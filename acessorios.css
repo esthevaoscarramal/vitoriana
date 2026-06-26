@@ -1,0 +1,218 @@
+*{
+    margin:0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background:#c1c1c1;
+}
+
+
+
+
+
+
+
+
+
+
+
+.top-menu{
+    background:#ebeaea;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding: 30px;
+}
+
+.top-menu a{
+    text-decoration:none;
+    color:#000;
+    margin:0 8px;
+    font-size:13px;
+}
+
+.Vitoriana a{
+    font-family: serif;
+    font-size:42px;
+    font-weight:300;
+}
+.Vitoriana{
+    transition:0.3s;
+}
+.Vitoriana:hover{
+    transform:scale(1.1);
+}
+
+.icons{
+    display:flex;
+    gap: 20px;
+}
+
+header input{
+    width:100%;
+    padding:10px;
+    border:none;
+    background:#3e3b3b;
+    color:white;
+}
+
+
+
+
+
+
+
+
+
+
+
+.titulo{
+    background:#ececec;
+    padding:15px;
+}
+
+.titulo h1{
+    text-align:center;
+    color:rgb(41, 41, 41);
+    font-size: 60px;
+    font-weight:300;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.banner img{
+    width:100%;
+}
+
+
+
+
+
+
+
+
+
+
+.produtos{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    padding: 50px
+    position: relative;
+}
+
+.produto{
+    background: #ffffff;
+    height: 300px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.produto img{
+    max-width: 100%;
+    max-height: 80%;
+    transition: 0.3s;
+}
+
+.produto:hover img{
+    transform: scale(1.1);
+}
+
+.ver-mais{
+    text-align: center;
+    padding: 15px;
+}
+
+.ver-mais a{
+    color: #555;
+    text-decoration: none;
+}
+
+.produto .fa-bookmark{
+  position: absolute;
+  top: 15px;      
+  right: 15px;    
+  font-size: 24px; 
+  color: #000000;       
+  cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+.footer{
+    border-top:1px solid #888;
+    background:#ececec;
+    padding:20px 40px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.footer-logo img{
+    width:90px;
+}
+
+.footer-social{
+    text-align:center;
+}
+
+.footer-contact h3{
+    font-size:16px;
+    font-weight:400;
+    margin-bottom:10px;
+}
+
+.social-icons{
+    display:flex;
+    gap:15px;
+}
+
+.social-icons a{
+    color:#000;
+    font-size:32px;
+    text-decoration:none;
+}
+
+.footer-contact{
+    text-align:center;
+}
+
+.contato{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.contato i{
+    font-size:32px;
+}
+
+.contato a{
+    color:#555;
+    font-size:14px;
+    text-decoration:underline;
+}
+
+
+

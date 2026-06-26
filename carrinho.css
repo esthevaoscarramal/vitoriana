@@ -1,0 +1,120 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f5f5f5;
+    min-height:100vh;
+    font-family:Arial, sans-serif;
+}
+
+header{
+    height:55px;
+    border-bottom:1px solid #747373;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+header h1 a{
+    font-family:"Times New Roman", serif;
+    font-size:42px;
+    font-weight:300;
+    letter-spacing:1px;
+    color:#444;
+    text-decoration: none;
+}
+
+p{
+    text-align: center;
+    height: 80px;
+    color: #747373;
+    font-size: 20px;
+}
+
+.carrinho{
+    text-align: center;
+    color:#e2e2e2;
+}
+
+
+
+
+
+.vazio{
+
+    color: #444;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer{
+    height:100px;
+    border-top:1px solid #888;
+    background:#ececec;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 50px;
+}
+
+.logo-footer img{
+    height:70px;
+}
+
+.redes{
+    text-align:center;
+}
+
+.redes h3{
+    font-size:18px;
+    font-weight:500;
+    margin-bottom:5px;
+}
+
+.icones{
+    display:flex;
+    gap:20px;
+    font-size:22px;
+}
+
+.contato{
+    text-align:center;
+}
+
+.contato h3{
+    font-size:18px;
+    font-weight:500;
+    margin-bottom:5px;
+}
+
+.email{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    
+
+}
+
+.email a{
+    color:#555;
+    text-decoration:underline;
+    
+}

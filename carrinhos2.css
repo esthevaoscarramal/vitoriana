@@ -1,0 +1,189 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f5f5f5;
+    min-height:100vh;
+    font-family:Arial, sans-serif;
+}
+
+header{
+    height:70px;
+    border-bottom:1px solid #cfcfcf;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+header h1 a{
+    font-family:"Times New Roman", serif;
+    font-size:42px;
+    font-weight:300;
+    color:#444;
+    text-decoration: none;
+}
+
+main{
+    text-align:center;
+    padding:40px 20px;
+}
+
+main h2{
+    color:#666;
+    font-size:26px;
+    font-weight:400;
+    margin-bottom:30px;
+}
+
+.produto{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.produto img{
+    width:150px;
+    height:150px;
+    object-fit:contain;
+}
+
+.info{
+    margin-top:15px;
+}
+
+.info h3{
+    font-size:22px;
+    color:#444;
+    margin-bottom:5px;
+}
+
+.info p{
+    color:#888;
+    margin-bottom:5px;
+}
+
+.info span{
+    font-size:22px;
+    font-weight:bold;
+    color:#222;
+}
+
+.quantidade{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:12px;
+    margin-top:20px;
+}
+
+.quantidade button{
+    width:35px;
+    height:35px;
+    border:none;
+    border-radius:5px;
+    background:#dcdcdc;
+    cursor:pointer;
+    font-size:18px;
+}
+
+.quantidade span{
+    font-size:18px;
+    font-weight:bold;
+}
+
+.botoes{
+    margin-top:30px;
+    display:flex;
+    justify-content:center;
+    gap:15px;
+}
+
+.continuar,
+.finalizar{
+    padding:12px 18px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:14px;
+}
+
+.continuar{
+    background:#dcdcdc;
+    color:#333;
+}
+
+.finalizar{
+    background:#333;
+    color:white;
+}
+
+footer{
+    margin-top:60px;
+    height:100px;
+    background:#ececec;
+    border-top:1px solid #cfcfcf;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 40px;
+}
+
+.logo-footer img{
+    height:60px;
+}
+
+.redes,
+.contato{
+    text-align:center;
+}
+
+.redes h3,
+.contato h3{
+    font-size:16px;
+    margin-bottom:8px;
+}
+
+.icones{
+    display:flex;
+    gap:15px;
+    font-size:20px;
+}
+
+.email{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:8px;
+}
+
+.email a{
+    color:#555;
+    text-decoration:none;
+}
+
+
+.quantidade button:hover{
+    background-color: #bdbdbd;
+}
+
+.continuar:hover{
+    background-color: #c4c4c4;
+}
+
+.finalizar:hover{
+    background-color: #000;
+}
+
+.icones i:hover{
+    color: #666;
+    cursor: pointer;
+}
+
+.email a:hover{
+    color: #000;
+}

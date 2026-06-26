@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.icons{
+   align-items: center;
+}
+.caixa{
+    display: flex;
+   width: 100%;
+   color: #484848;
+}
+.top-menu{
+   display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.top-menu a{
+    text-decoration:none;
+    color:#000000;
+}
+    .Vitoriana a{
+    font-family: serif;
+}
+.icons{
+    display:flex;
+    gap: 20px;
+}
+h2{
+    text-align: center;
+    color: #505050;
+}
+input{
+    background-color: #5a5959;
+    width: 300%;
+}
+.mensagem{
+text-align: center;
+padding: 60px;
+}
+.footer{
+    border-top:1px solid #080808;
+    background:#ececec;
+    padding:20px 40px;
+    display:flex;
+    justify-content:space-between;
+}
+.footer-logo img{
+    width:90px;
+}
+
+.social-icons a{
+    color:#000;
+    font-size:32px;
+    text-decoration:none;
+}
+.contato a{
+    color:#555;
+    font-size:14px;
+    text-decoration:underline;
+}
+.produtos{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    padding: 50px
+}
+.produto{
+    background: #ffffff;
+    height: 300px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.produto img{
+    max-width: 100%;
+    max-height: 110%;
+}
+.produto:hover img{
+    transform: scale(1.1);
+}
+.ver-mais{
+    text-align: center;
+    padding: 15px;
+}
+body{
+    background-color: #eae9e9;
+}
+.produto .fa-bookmark{
+ position: absolute;
+  top: 15px;      
+  right: 15px;     
+  color: #000000;       
+  
+}
